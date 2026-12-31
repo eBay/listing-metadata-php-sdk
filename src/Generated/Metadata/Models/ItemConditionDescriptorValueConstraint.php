@@ -38,7 +38,7 @@ class ItemConditionDescriptorValueConstraint implements AdditionalDataHolder, Pa
     private ?string $applicableToConditionDescriptorId = null;
     
     /**
-     * @var array<string>|null $applicableToConditionDescriptorValueIds This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.
+     * @var array<string>|null $applicableToConditionDescriptorValueIds This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.
     */
     private ?array $applicableToConditionDescriptorValueIds = null;
     
@@ -75,7 +75,7 @@ class ItemConditionDescriptorValueConstraint implements AdditionalDataHolder, Pa
     }
 
     /**
-     * Gets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.
+     * Gets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.
      * @return array<string>|null
     */
     public function getApplicableToConditionDescriptorValueIds(): ?array {
@@ -128,7 +128,7 @@ class ItemConditionDescriptorValueConstraint implements AdditionalDataHolder, Pa
     }
 
     /**
-     * Sets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.
+     * Sets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.
      * @param array<string>|null $value Value to set for the applicableToConditionDescriptorValueIds property.
     */
     public function setApplicableToConditionDescriptorValueIds(?array $value): void {

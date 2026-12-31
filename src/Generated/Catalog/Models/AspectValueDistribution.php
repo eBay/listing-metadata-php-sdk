@@ -37,7 +37,7 @@ class AspectValueDistribution implements AdditionalDataHolder, Parsable
     private ?string $localizedAspectValue = null;
     
     /**
-     * @var int|null $matchCount The number of times the value of <strong>localizedAspectValue</strong> has been used for eBay product listings. By comparing this quantity to the <strong>matchCount</strong> for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the <strong>search</strong> call's <strong>aspect_filter</strong> parameter to refine your search.
+     * @var int|null $matchCount The number of times the value of <strong>localizedAspectValue</strong> has been used for eBay product listings. By comparing this quantity to the <strong>matchCount</strong> for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the <strong>search</strong> call's <strong>aspect_filter</strong> parameter to refine your search.
     */
     private ?int $matchCount = null;
     
@@ -92,7 +92,7 @@ class AspectValueDistribution implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the matchCount property value. The number of times the value of <strong>localizedAspectValue</strong> has been used for eBay product listings. By comparing this quantity to the <strong>matchCount</strong> for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the <strong>search</strong> call's <strong>aspect_filter</strong> parameter to refine your search.
+     * Gets the matchCount property value. The number of times the value of <strong>localizedAspectValue</strong> has been used for eBay product listings. By comparing this quantity to the <strong>matchCount</strong> for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the <strong>search</strong> call's <strong>aspect_filter</strong> parameter to refine your search.
      * @return int|null
     */
     public function getMatchCount(): ?int {
@@ -135,7 +135,7 @@ class AspectValueDistribution implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the matchCount property value. The number of times the value of <strong>localizedAspectValue</strong> has been used for eBay product listings. By comparing this quantity to the <strong>matchCount</strong> for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the <strong>search</strong> call's <strong>aspect_filter</strong> parameter to refine your search.
+     * Sets the matchCount property value. The number of times the value of <strong>localizedAspectValue</strong> has been used for eBay product listings. By comparing this quantity to the <strong>matchCount</strong> for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the <strong>search</strong> call's <strong>aspect_filter</strong> parameter to refine your search.
      * @param int|null $value Value to set for the matchCount property.
     */
     public function setMatchCount(?int $value): void {

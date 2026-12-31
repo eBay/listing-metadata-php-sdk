@@ -33,7 +33,7 @@ class ItemConditionDescriptorValue implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var array<string>|null $conditionDescriptorValueAdditionalHelpText Additional information about the the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.
+     * @var array<string>|null $conditionDescriptorValueAdditionalHelpText Additional information about the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.
     */
     private ?array $conditionDescriptorValueAdditionalHelpText = null;
     
@@ -82,7 +82,7 @@ class ItemConditionDescriptorValue implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.
+     * Gets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.
      * @return array<string>|null
     */
     public function getConditionDescriptorValueAdditionalHelpText(): ?array {
@@ -165,7 +165,7 @@ class ItemConditionDescriptorValue implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.
+     * Sets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.
      * @param array<string>|null $value Value to set for the conditionDescriptorValueAdditionalHelpText property.
     */
     public function setConditionDescriptorValueAdditionalHelpText(?array $value): void {

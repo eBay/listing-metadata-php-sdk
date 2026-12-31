@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type provides applicable shipping carrier metadata for returned for the marketplace.
+ * This type provides applicable shipping carrier metadata returned for the marketplace.
 */
 class ShippingCarrierResponse implements AdditionalDataHolder, Parsable 
 {
