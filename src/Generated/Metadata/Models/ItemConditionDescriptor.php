@@ -42,17 +42,17 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     private ?string $conditionDescriptorHelpText = null;
     
     /**
-     * @var string|null $conditionDescriptorId The unique identification number of a condition descriptor associated with with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item.
+     * @var string|null $conditionDescriptorId The unique identification number of a condition descriptor associated with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item.
     */
     private ?string $conditionDescriptorId = null;
     
     /**
-     * @var string|null $conditionDescriptorName The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>
+     * @var string|null $conditionDescriptorName The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>.
     */
     private ?string $conditionDescriptorName = null;
     
     /**
-     * @var array<ItemConditionDescriptorValue>|null $conditionDescriptorValues This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, The ID <code>40001</code> is ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.
+     * @var array<ItemConditionDescriptorValue>|null $conditionDescriptorValues This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, the ID <code>40001</code> is the ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.
     */
     private ?array $conditionDescriptorValues = null;
     
@@ -97,7 +97,7 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the conditionDescriptorId property value. The unique identification number of a condition descriptor associated with with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item.
+     * Gets the conditionDescriptorId property value. The unique identification number of a condition descriptor associated with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item.
      * @return string|null
     */
     public function getConditionDescriptorId(): ?string {
@@ -105,7 +105,7 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the conditionDescriptorName property value. The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>
+     * Gets the conditionDescriptorName property value. The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>.
      * @return string|null
     */
     public function getConditionDescriptorName(): ?string {
@@ -113,7 +113,7 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the conditionDescriptorValues property value. This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, The ID <code>40001</code> is ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.
+     * Gets the conditionDescriptorValues property value. This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, the ID <code>40001</code> is the ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.
      * @return array<ItemConditionDescriptorValue>|null
     */
     public function getConditionDescriptorValues(): ?array {
@@ -173,7 +173,7 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the conditionDescriptorId property value. The unique identification number of a condition descriptor associated with with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item.
+     * Sets the conditionDescriptorId property value. The unique identification number of a condition descriptor associated with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item.
      * @param string|null $value Value to set for the conditionDescriptorId property.
     */
     public function setConditionDescriptorId(?string $value): void {
@@ -181,7 +181,7 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the conditionDescriptorName property value. The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>
+     * Sets the conditionDescriptorName property value. The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>.
      * @param string|null $value Value to set for the conditionDescriptorName property.
     */
     public function setConditionDescriptorName(?string $value): void {
@@ -189,7 +189,7 @@ class ItemConditionDescriptor implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the conditionDescriptorValues property value. This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, The ID <code>40001</code> is ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.
+     * Sets the conditionDescriptorValues property value. This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, the ID <code>40001</code> is the ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.
      * @param array<ItemConditionDescriptorValue>|null $value Value to set for the conditionDescriptorValues property.
     */
     public function setConditionDescriptorValues(?array $value): void {

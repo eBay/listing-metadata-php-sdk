@@ -43,7 +43,7 @@ class ProductRequest implements AdditionalDataHolder, Parsable
     private ?array $dataset = null;
     
     /**
-     * @var array<string>|null $datasetPropertyName This comma-delimted array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class="tablenote"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>
+     * @var array<string>|null $datasetPropertyName This comma-delimited array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class="tablenote"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>
     */
     private ?array $datasetPropertyName = null;
     
@@ -108,7 +108,7 @@ class ProductRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the datasetPropertyName property value. This comma-delimted array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class="tablenote"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>
+     * Gets the datasetPropertyName property value. This comma-delimited array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class="tablenote"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>
      * @return array<string>|null
     */
     public function getDatasetPropertyName(): ?array {
@@ -218,7 +218,7 @@ class ProductRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the datasetPropertyName property value. This comma-delimted array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class="tablenote"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>
+     * Sets the datasetPropertyName property value. This comma-delimited array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class="tablenote"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>
      * @param array<string>|null $value Value to set for the datasetPropertyName property.
     */
     public function setDatasetPropertyName(?array $value): void {

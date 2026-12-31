@@ -37,7 +37,7 @@ class PropertyValuesRequest implements AdditionalDataHolder, Parsable
     private ?string $categoryId = null;
     
     /**
-     * @var array<PropertyFilterInner>|null $propertyFilters This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.
+     * @var array<PropertyFilterInner>|null $propertyFilters This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.
     */
     private ?array $propertyFilters = null;
     
@@ -98,7 +98,7 @@ class PropertyValuesRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the propertyFilters property value. This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.
+     * Gets the propertyFilters property value. This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.
      * @return array<PropertyFilterInner>|null
     */
     public function getPropertyFilters(): ?array {
@@ -150,7 +150,7 @@ class PropertyValuesRequest implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the propertyFilters property value. This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.
+     * Sets the propertyFilters property value. This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.
      * @param array<PropertyFilterInner>|null $value Value to set for the propertyFilters property.
     */
     public function setPropertyFilters(?array $value): void {
